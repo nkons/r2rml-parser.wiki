@@ -21,4 +21,4 @@ Current implementation supports the following constructs:
 * rr:template
 * rr:termType
 
-Where rr is the R2RML namespace: (http://www.w3.org/ns/r2rml#)
+Where rr is the R2RML namespace: (http://www.w3.org/ns/r2rml#).
