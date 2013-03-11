@@ -1,3 +1,3 @@
 Welcome to the r2rml-parser wiki!
 
-See [R2RML Construct Coverage](R2RML-Construct-Coverage).
+See [R2RML Construct Coverage](wiki/R2RML Construct Coverage).
