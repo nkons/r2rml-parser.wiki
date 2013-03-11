@@ -1,0 +1,24 @@
+Current implementation supports the following constructs:
+
+* rr:class
+* rr:constant
+* rr:column
+* rr:datatype
+* rr:IRI
+* rr:language
+* rr:Literal
+* rr:LogicalTable
+* rr:logicalTable
+* rr:object
+* rr:objectMap
+* rr:predicate
+* rr:predicateMap
+* rr:predicateObjectMap
+* rr:sqlQuery
+* rr:subject
+* rr:subjectMap
+* rr:tableName
+* rr:template
+* rr:termType
+
+Where rr is the R2RML namespace: (http://www.w3.org/ns/r2rml#)
