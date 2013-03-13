@@ -14,7 +14,7 @@ Current implementation supports the following constructs:
 * rr:predicate
 * rr:predicateMap
 * rr:predicateObjectMap
-* rr:sqlQuery
+* rr:sqlQuery (no nesting, union, intersection or difference in query)
 * rr:subject
 * rr:subjectMap
 * rr:tableName
