@@ -11,6 +11,7 @@ Current implementation supports the following constructs:
 * rr:logicalTable
 * rr:object
 * rr:objectMap
+* rr:parentTriplesMap
 * rr:predicate
 * rr:predicateMap
 * rr:predicateObjectMap
@@ -22,3 +23,12 @@ Current implementation supports the following constructs:
 * rr:termType
 
 Where rr is the R2RML namespace: (http://www.w3.org/ns/r2rml#).
+
+Constructs not supported yet:
+
+* rr:child
+* rr:graph
+* rr:joinCondition
+* rr:parent
+* rr:sqlVersion
+* rr:SQL2008
