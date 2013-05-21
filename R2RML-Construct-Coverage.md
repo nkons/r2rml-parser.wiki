@@ -27,7 +27,9 @@ Where rr is the R2RML namespace: (http://www.w3.org/ns/r2rml#).
 Constructs not supported yet:
 
 * rr:child
+* rr:defaultGraph
 * rr:graph
+* rr:graphMap
 * rr:joinCondition
 * rr:parent
 * rr:sqlVersion
