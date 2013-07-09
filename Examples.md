@@ -38,3 +38,19 @@ replace(replace(replace(replace(replace(replace(mv.text_value,'Greek','ell'),'Sp
       mfr.qualifier IS NULL
    """.
 </pre></code>
+
+1. Allow templates involving many table fields when generating URI's or Literals:
+<code><pre>
+map:persons
+      rr:logicalTable [ rr:tableName '"eperson"'; ];
+      rr:subjectMap [
+            rr:template 'http://data.example.org/repository/person/{"eperson_id"}';
+            rr:class foaf:Person;
+      ];
+      rr:predicateObjectMap [
+            rr:predicate foaf:name;
+            rr:objectMap [ rr:template '{"firstname"} {"lastname"}' ;
+                  rr:termType rr:Literal;
+            ]
+      ].
+</pre></code>
