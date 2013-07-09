@@ -1,7 +1,17 @@
-The following are examples of what you can do using the tool (more content to be added here)
+The following are examples of the capabilities the R2RML Parser tool offers.
 
-1. Allow **arbitrary** queries as logical views, using the rr:sqlQuery construct:
+1. Allow **arbitrary** queries as logical views, using the <tt>rr:sqlQuery</tt> construct:
 <code><pre>
+   map:dc-creator
+      rr:logicalTable <#dc-creator-view>;
+      rr:subjectMap [
+         rr:template 'http://data.example.com/item/{"handle"}';
+         rr:class dcterms:BibliographicResource;
+      ];
+      rr:predicateObjectMap [
+         rr:predicate dcterms:creator;
+         rr:objectMap [ rr:column '"text_value"' ];
+      ].
 <#dc-creator-view>
    rr:sqlQuery """
       SELECT i.item_id AS item_id, mv.text_value AS text_value
@@ -19,7 +29,7 @@ The following are examples of what you can do using the tool (more content to be
    """.
 </pre></code>
 
-1. Allow **functions** in the SQL queries, for instance string manipulation functions (such as replace), which can be **nested**:
+1. Allow **functions** in the SQL queries, for instance string manipulation functions (such as the SQL function <tt>replace</tt>), which can be **nested**:
 <code><pre>
 <#dc-language-view>
    rr:sqlQuery """
@@ -39,7 +49,7 @@ replace(replace(replace(replace(replace(replace(mv.text_value,'Greek','ell'),'Sp
    """.
 </pre></code>
 
-1. Allow templates involving many table fields when generating URI's or Literals:
+1. Allow templates, using <tt>rr:template</tt> involving many table fields when generating URI's or Literals:
 <code><pre>
 map:persons
       rr:logicalTable [ rr:tableName '"eperson"'; ];
