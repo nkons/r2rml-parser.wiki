@@ -7,5 +7,5 @@ The implementation in its current form:
 1. Allows exporting the results in an RDF file, with a user-defined syntax
 1. Allows exporting the results in a database, using Jena SDB backend
 1. Exports RDF in times that are blazing fast compared to synchronous sparql-to-sql translators
-1. [Examples](Examples)
+1. [Examples](wiki/Examples)
 1. [Known issues](wiki/Known issues)
