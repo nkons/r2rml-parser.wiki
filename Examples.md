@@ -1,6 +1,6 @@
 The following are examples of the capabilities the R2RML Parser tool offers.
 
-1. Allow **arbitrary** queries as logical views, using the <tt>rr:sqlQuery</tt> construct:
+1. Allow **arbitrary** SQL queries as logical views, using the <tt>rr:sqlQuery</tt> construct:
 <code><pre>
    map:dc-creator
       rr:logicalTable <#dc-creator-view>;
