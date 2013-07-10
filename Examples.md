@@ -5,7 +5,7 @@ The following are examples of the capabilities the R2RML Parser tool offers.
    map:dc-creator
       rr:logicalTable <#dc-creator-view>;
       rr:subjectMap [
-         rr:template 'http://data.example.com/item/{"handle"}';
+         rr:template 'http://data.example.com/item/{"item_id"}';
          rr:class dcterms:BibliographicResource;
       ];
       rr:predicateObjectMap [
