@@ -1,4 +1,4 @@
-Welcome to the r2rml-parser wiki!
+Welcome to the R2RML Parser tool wiki!
 
 The implementation in its current form:
 
