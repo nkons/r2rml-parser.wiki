@@ -6,6 +6,6 @@
 
     source database connection properties ( *db.host*, *db.port*, *db.name*, *db.login*, *db.password*, *db.driver* ).
 
-    *jena.destinationFileName*: The file containing the output in RDF, based on the mapping file and the source database.
+    *jena.destinationFileName*: The file that will contain the output in RDF, based on the mapping file and the source database.
 
 1. Execute r2rml-parser.bat (r2rml-parser.sh in linux).
