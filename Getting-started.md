@@ -1,4 +1,4 @@
-1. Dowload and extract the latest release
+1. Dowload and extract the [latest release](https://github.com/nkons/r2rml-parser/releases).
 
 1. Modify the file r2rml.properties. Here you can configure almost anything, without altering the source code. The most important properties are the following:
 
