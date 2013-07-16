@@ -1,5 +1,7 @@
 Welcome to the R2RML Parser tool wiki!
 
+See the [Getting started](wiki/Getting started) page with instructions about how to start obtaining useful results.
+
 The implementation in its current form:
 
 1. Covers most of the R2RML functionality (see [R2RML Construct Coverage](wiki/R2RML-Construct-Coverage))
