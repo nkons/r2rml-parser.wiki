@@ -2,7 +2,7 @@
 
 1. Modify the file r2rml.properties. Here you can configure almost anything, without altering the source code. The most important properties are the following:
 
-    *mapping.file*: The R2RML mapping file that defines how the mappings will be materialized.
+    *mapping.file*: The R2RML mapping file that defines how the mappings will be materialized. Make sure you provide valid SQL queries and respect R2RML syntax.
 
     source database connection properties ( *db.host*, *db.port*, *db.name*, *db.login*, *db.password*, *db.driver* ).
 
