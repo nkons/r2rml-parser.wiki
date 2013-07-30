@@ -49,7 +49,7 @@ replace(replace(replace(replace(replace(replace(mv.text_value,'Greek','ell'),'Sp
    """.
 </pre></code>
 
-1. Allow templates, using <tt>rr:template</tt> involving many table fields when generating URI's or Literals:
+1. Allow **templates**, using <tt>rr:template</tt> involving many table fields when generating URI's or Literals:
 <code><pre>
 map:persons
       rr:logicalTable [ rr:tableName '"eperson"'; ];
