@@ -8,4 +8,4 @@
 
     *jena.destinationFileName*: The file that will contain the output in RDF, based on the mapping file and the source database.
 
-1. Execute r2rml-parser.bat (r2rml-parser.sh in linux, do not forget to run chmod +x r2rml-parser.sh before execution).
+1. Execute r2rml-parser.bat (r2rml-parser.sh in linux, do not forget to run `chmod +x r2rml-parser.sh` before execution).
