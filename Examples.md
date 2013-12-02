@@ -65,9 +65,9 @@ map:persons
       ].
 </pre></code>
 
-1. Allow **reference** to triple maps as objects to a triple map, using <tt>rr:RefObjectMap</tt>. In the following example, the objects in the <tt>rr:TriplesMap1</tt> mapping definition are the subjects in <tt>rr:TriplesMap2</tt>. The <tt>rr:joinCondition</tt> states that the parent table field <tt>Sport.ID</tt> values are the ones that exist in the child table field <tt>Student.Sport</tt>.
+1. Allow **reference** to triple maps as objects to a triple map, using <tt>rr:RefObjectMap</tt>. In the following example, the objects in the <tt>map:TriplesMap1</tt> mapping definition are the subjects in <tt>map:TriplesMap2</tt>. The <tt>rr:joinCondition</tt> states that the parent table field <tt>Sport.ID</tt> values are the ones that also exist in the child table field <tt>Student.Sport</tt>.
 <code><pre>
-<TriplesMap1>
+map:TriplesMap1
     a rr:TriplesMap;
     rr:logicalTable [ rr:tableName  "\"Student\"" ];
     rr:subjectMap [ rr:template "http://example.com/resource/student_{\"ID\"}"; ]; 
@@ -81,14 +81,14 @@ map:persons
         rr:predicate <http://example.com/ontology/practises> ; 
         rr:objectMap [
           a rr:RefObjectMap ;
-          rr:parentTriplesMap <TriplesMap2>;
+          rr:parentTriplesMap map:TriplesMap2;
           rr:joinCondition [
               rr:child "\"Sport\"" ;
               rr:parent "\"ID\"" ; ]
         ];
     ];
     .
-<TriplesMap2>
+map:TriplesMap2
     a rr:TriplesMap;
     rr:logicalTable [ rr:tableName  "\"Sport\"" ];
     rr:subjectMap [ rr:template "http://example.com/resource/sport_{\"ID\"}"; ]; 
