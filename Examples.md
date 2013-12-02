@@ -65,7 +65,7 @@ map:persons
       ].
 </pre></code>
 
-1. Allow **reference** to triple maps as objects to a triple map, using <tt>rr:RefObjectMap</tt>. Use of <tt>rr:joinCondition</tt>, <tt>rr:parent</tt> and <tt>rr:child</tt> is optional. In the following example, the objects in the <tt>map:TriplesMap1</tt> mapping definition are the subjects in <tt>map:TriplesMap2</tt>. The <tt>rr:joinCondition</tt> states that the parent table field <tt>Sport.ID</tt> values are the ones that also exist in the child table field <tt>Student.Sport</tt>.
+1. Allow **reference** to other triple map subjects as objects to a triple map definition, using <tt>rr:RefObjectMap</tt>. Use of <tt>rr:joinCondition</tt>, <tt>rr:parent</tt> and <tt>rr:child</tt> is optional. In the following example, the objects in the <tt>map:TriplesMap1</tt> mapping definition are the subjects in <tt>map:TriplesMap2</tt>. The <tt>rr:joinCondition</tt> states that the parent table field <tt>Sport.ID</tt> values are the ones that also exist in the child table field <tt>Student.Sport</tt>.
 <code><pre>
 map:TriplesMap1
     a rr:TriplesMap;
