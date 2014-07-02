@@ -4,7 +4,7 @@
 
     *mapping.file*: The R2RML mapping file that defines how the mappings will be materialized. Make sure you provide valid SQL queries and respect R2RML syntax.
 
-    source database connection properties ( *db.host*, *db.port*, *db.name*, *db.login*, *db.password*, *db.driver* ).
+    source database connection properties ( *db.url*, *db.login*, *db.password*, *db.driver* ).
 
     In case of exporting as an RDF file on the hard disk:*jena.destinationFileName*: The file that will contain the output in RDF, based on the mapping file and the source database.
 
