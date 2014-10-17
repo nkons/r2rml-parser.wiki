@@ -1,6 +1,6 @@
 1. Dowload and extract the [latest release](https://github.com/nkons/r2rml-parser/releases) of the R2RML Parser tool.
 
-1. Modify the file r2rml.properties. Here you can configure almost anything, without altering the source code. The most important properties are the following:
+1. Modify the properties file (r2rml.properties by default, but can be parameterized). Here you can configure almost anything, without altering the source code. The most important properties are the following:
 
     *mapping.file*: The R2RML mapping file that defines how the mappings will be materialized. Make sure you provide valid SQL queries and respect R2RML syntax.
 
