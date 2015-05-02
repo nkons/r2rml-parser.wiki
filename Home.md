@@ -13,3 +13,5 @@ The implementation in its current form:
 [**Get started!**](wiki/Getting started)
 
 Please send any feedback/questions by email to [nkons@live.com](mailto:nkons@live.com), or by direct message (dm) via twitter to [@nkonstantinou](https://twitter.com/nkonstantinou). We'll be happy to discuss how to export your data into RDF.
+
+[Who uses R2RML Parser?](wiki/R2RML Parser Usage)
