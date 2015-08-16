@@ -6,7 +6,7 @@ Book Chapter featuring an example of how to use R2RML Parser to export DSpace co
 
 Revised and extended version of the WIMS'14 paper [4] for a Special Issue in IJAIT:
 
-[5] N. Konstantinou, D.E. Spanos, D. Kouis, N. Mitrou: [An Approach for the Incremental Export of Relational Databases into RDF Graphs](https://www.researchgate.net/publication/275251864_An_Approach_for_the_Incremental_Export_of_Relational_Databases_into_RDF_Graphs), In International Journal on Artificial Intelligence Tools, 24 (2), 2015 [(doi:10.1142/S0218213015400138)](http://dx.doi.org/10.1142/S0218213015400138) [(slides for HDMS'15)](http://nkons.github.io/slides/konstantinou_hdms15.pptx)
+[5] N. Konstantinou, D.E. Spanos, D. Kouis, N. Mitrou: [An Approach for the Incremental Export of Relational Databases into RDF Graphs](https://www.researchgate.net/publication/275251864_An_Approach_for_the_Incremental_Export_of_Relational_Databases_into_RDF_Graphs), In International Journal on Artificial Intelligence Tools, 24 (2), 2015 [(doi:10.1142/S0218213015400138)](http://dx.doi.org/10.1142/S0218213015400138) [(fulltext)](http://nkons.github.io/papers/ijait_v10_camera_ready.pdf) [(slides for HDMS'15)](http://nkons.github.io/slides/konstantinou_hdms15.pptx)
 
 Exporting RDF dumps without having to re-generate the whole resulting RDF graph. Here is our approach:
 
