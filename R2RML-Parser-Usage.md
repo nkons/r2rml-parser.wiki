@@ -4,7 +4,7 @@ The software is effectively used by scholars and companies worldwide, including:
 * [Abbvie](http://www.abbvie.com/)
 * [Financial Times](http://www.ft.com/)
 
-The following list contains SPARQL endpoints of datasets that have been exported to RDF using R2RML Parser
+Examples of SPARQL endpoints to datasets that have been exported to RDF using this tool:
 
 * [http://lod.mapybezbarier.cz/sparql](http://lod.mapybezbarier.cz/sparql). Also, the full [dataset](https://mapybezbarier.cz/en/export-dat) is available for download.
 * [http://data.ekt.gr/sparql](http://data.ekt.gr/sparql). Also, a [faceted search & find service](http://data.ekt.gr/fct/) is available.
