@@ -6,8 +6,8 @@ The software is effectively used by scholars and companies worldwide, including:
 
 Examples of SPARQL endpoints to datasets that have been exported to RDF using this tool:
 
-* [http://lod.mapybezbarier.cz/sparql](http://lod.mapybezbarier.cz/sparql). Also, the full [dataset](https://mapybezbarier.cz/en/export-dat) is available for download.
-* [http://data.ekt.gr/sparql](http://data.ekt.gr/sparql). Also, a [faceted search & find service](http://data.ekt.gr/fct/) is available.
-* [http://repository.biodiversity-info.gr:8890/sparql](http://repository.biodiversity-info.gr:8890/sparql). Also, a [faceted search & find service](http://repository.biodiversity-info.gr:8890/fct/) is available.
+* [http://lod.mapybezbarier.cz/sparql](http://lod.mapybezbarier.cz/sparql). Also, the full [dataset](https://mapybezbarier.cz/en/export-dat).
+* [http://data.ekt.gr/sparql](http://data.ekt.gr/sparql). Also, a [faceted search & find service](http://data.ekt.gr/fct/).
+* [http://repository.biodiversity-info.gr:8890/sparql](http://repository.biodiversity-info.gr:8890/sparql). Also, a [faceted search & find service](http://repository.biodiversity-info.gr:8890/fct/).
 
 If you are also using R2RML Parser, please register your interest to also be included in this list.
