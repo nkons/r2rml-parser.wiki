@@ -1,3 +1,5 @@
+### Using the binary
+
 1. Dowload and extract the [latest release](https://github.com/nkons/r2rml-parser/releases) of the R2RML Parser tool.
 
 1. Modify the properties file (r2rml.properties by default, but you can define your properties using the `-p` command line option, e.g. `./r2rml-parser.sh -p my.properties`). Here you can configure almost anything, without altering the source code. The most important properties are the following:
@@ -13,3 +15,20 @@
     *jena.tdb.directory*: If property *jena.storeOutputModelUsingTdb* is set to *true*, this property defines the directory where the target model will be serialized
 
 1. Execute r2rml-parser.bat (r2rml-parser.sh in linux, do not forget to run `chmod +x r2rml-parser.sh` before execution).
+
+
+###Developing using the source code
+
+1. Install git (https://git-scm.com/). Optionally a git client with a GUI (e.g. https://desktop.github.com/ or any of the free available).
+
+1. Clone the repository locally (`git clone https://github.com/nkons/r2rml-parser.git` or `git clone git@github.com:nkons/r2rml-parser.git`).
+
+1. Install a Java JDK (a JDK, not a JRE, as it is needed by Maven to compile the code).
+
+1. Use an IDE. I would recommend Eclipse. It also has a git client. Conveniently, it also has an embedded Maven runtime.
+
+1. Import the project into Eclipse (File -> Import -> Existing Maven projects).
+
+1. From Eclipse, compile and run the project using mvn package: Right click on project head -> Run as -> Maven build... -> package (in the Goals textbox).
+
+1. Once this finishes, the folder "target" will contain your version of the tool, which you will be able to execute via the command line. Alternatively, you can run the project from within Eclipse by right clicking on Main.java -> Run as -> Java application.
