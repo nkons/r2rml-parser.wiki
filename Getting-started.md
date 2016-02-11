@@ -37,5 +37,4 @@
 In the [iswc](https://github.com/nkons/r2rml-parser/tree/master/iswc) folder you will find:
 * An sql export of a postgres database ([iswc-postgres_dump.sql](https://github.com/nkons/r2rml-parser/blob/master/iswc/iswc-postgres_dump.sql)), and
 * A mapping file ([iswc-mapping_test.rdf](https://github.com/nkons/r2rml-parser/blob/master/iswc/iswc-mapping_test.rdf)).
-
-Load the database, and run the mapping file against the database. This will produce ([iswc-dump.rdf](https://github.com/nkons/r2rml-parser/blob/master/iswc/iswc-dump.rdf)), the third file in this folder.
+* An rdf dump ([iswc-dump.rdf](https://github.com/nkons/r2rml-parser/blob/master/iswc/iswc-dump.rdf)) of the database contents, produced when the mapping file is run against the database.
