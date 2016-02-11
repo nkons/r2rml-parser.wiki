@@ -32,3 +32,10 @@
 1. From Eclipse, compile and run the project using mvn package: Right click on project head -> Run as -> Maven build... -> package (in the Goals textbox).
 
 1. Once this finishes, the folder "target" will contain your version of the tool, which you will be able to execute via the command line. Alternatively, you can run the project from within Eclipse by right clicking on Main.java -> Run as -> Java application.
+
+###See included example
+In the [iswc](https://github.com/nkons/r2rml-parser/tree/master/iswc) folder you will find:
+* An sql export of a postgres database ([iswc-postgres_dump.sql](https://github.com/nkons/r2rml-parser/blob/master/iswc/iswc-postgres_dump.sql)), and
+* A mapping file ([iswc-mapping_test.rdf](https://github.com/nkons/r2rml-parser/blob/master/iswc/iswc-mapping_test.rdf)).
+
+Load the database, and run the mapping file against the database. This will produce ([iswc-dump.rdf](https://github.com/nkons/r2rml-parser/blob/master/iswc/iswc-dump.rdf)), the third file in this folder.
