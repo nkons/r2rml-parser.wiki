@@ -101,6 +101,6 @@ map:TriplesMap2
 </pre></code>
 
 1. **See included example** in the [iswc](https://github.com/nkons/r2rml-parser/tree/master/iswc) folder where you will find:
-    * An sql export of a postgres database ([iswc-postgres_dump.sql](https://github.com/nkons/r2rml-parser/blob/master/iswc/iswc-postgres_dump.sql)), and
-    * A mapping file ([iswc-mapping_test.rdf](https://github.com/nkons/r2rml-parser/blob/master/iswc/iswc-mapping_test.rdf)).
-    * An rdf dump ([iswc-dump.rdf](https://github.com/nkons/r2rml-parser/blob/master/iswc/iswc-dump.rdf)) of the database contents, produced when the mapping file is run against the database.
+    * an sql export of a postgres database ([iswc-postgres_dump.sql](https://github.com/nkons/r2rml-parser/blob/master/iswc/iswc-postgres_dump.sql)),
+    * a mapping file ([iswc-mapping_test.rdf](https://github.com/nkons/r2rml-parser/blob/master/iswc/iswc-mapping_test.rdf)), and
+    * an rdf dump ([iswc-dump.rdf](https://github.com/nkons/r2rml-parser/blob/master/iswc/iswc-dump.rdf)) of the database contents, produced when the mapping file is run against the database.
