@@ -4,3 +4,5 @@
 <http://example.com/Student/10/Venus%20Williams> and not <http://example.com/Student/10/Venus+Williams>
 
 1. Error messages have yet to become more descriptive
+
+1. NQuads are not supported yet
