@@ -13,7 +13,7 @@ Examples of SPARQL endpoints to datasets that have been exported to RDF using th
 
 Usage within projects:
 
-* [SmartOpenData project](http://www.smartopendata.eu/)
-
+* [SmartOpenData](http://www.smartopendata.eu/)
+* [NISRT](http://www.epset.gr/)
 
 If you are also using R2RML Parser, please register your interest to also be included in this list.
