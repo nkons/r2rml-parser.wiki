@@ -5,7 +5,7 @@ The software is effectively used by scholars and companies worldwide, including:
 * [Financial Times](http://www.ft.com/)
 * [Forest Management Institute, Czech Republic](http://www.uhul.cz/)
 
-Examples of SPARQL endpoints to datasets that have been exported to RDF using this tool:
+List of SPARQL endpoints to datasets that have been exported to RDF using this tool:
 
 * [http://lod.mapybezbarier.cz/sparql](http://lod.mapybezbarier.cz/sparql). Also, the full [dataset](https://mapybezbarier.cz/en/export-dat).
 * [http://data.ekt.gr/sparql](http://data.ekt.gr/sparql). Also, a [faceted search & find service](http://data.ekt.gr/fct/).
