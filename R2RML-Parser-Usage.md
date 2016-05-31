@@ -4,6 +4,7 @@ The software is effectively used by scholars and companies worldwide, including:
 * [Abbvie](http://www.abbvie.com/)
 * [Financial Times](http://www.ft.com/)
 * [Forest Management Institute, Czech Republic](http://www.uhul.cz/)
+* [Wells Fargo](http://www.wellsfargo.com/)
 
 List of SPARQL endpoints to datasets that have been exported to RDF using this tool:
 
