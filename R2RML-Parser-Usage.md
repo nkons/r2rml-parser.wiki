@@ -5,6 +5,7 @@ The software is effectively used by scholars and companies worldwide, including:
 * [Financial Times](http://www.ft.com/)
 * [Forest Management Institute, Czech Republic](http://www.uhul.cz/)
 * [Wells Fargo](http://www.wellsfargo.com/)
+* [CSC - IT Center for Science, Finland](http://www.csc.fi/)
 
 List of SPARQL endpoints to datasets that have been exported to RDF using this tool:
 
