@@ -14,4 +14,8 @@ The implementation in its current form:
 
 Please send any feedback/questions by email to [nkons@live.com](mailto:nkons@live.com), or by direct message (dm) via twitter to [@nkonstantinou](https://twitter.com/nkonstantinou). We'll be happy to discuss how to export your data into RDF.
 
+See Also:
+
+[Outstanding Paper Award](wiki/Outstanding-Paper-Award)
+
 [Who uses R2RML Parser?](wiki/R2RML Parser Usage)
