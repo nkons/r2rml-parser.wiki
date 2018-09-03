@@ -17,7 +17,7 @@
 1. Execute r2rml-parser.bat (r2rml-parser.sh in linux, do not forget to run `chmod +x r2rml-parser.sh` before execution).
 
 
-###Developing using the source code
+### Developing using the source code
 
 1. Install git (https://git-scm.com/). Optionally a git client with a GUI (e.g. https://desktop.github.com/ or any of the free available).
 
@@ -33,7 +33,7 @@
 
 1. Once this finishes, the folder "target" will contain your version of the tool, which you will be able to execute via the command line. Alternatively, you can run the project from within Eclipse by right clicking on Main.java -> Run as -> Java application.
 
-###See included example
+### See included example
 In the [iswc](https://github.com/nkons/r2rml-parser/tree/master/iswc) folder you will find:
 * an sql export of a postgres database ([iswc-postgres_dump.sql](https://github.com/nkons/r2rml-parser/blob/master/iswc/iswc-postgres_dump.sql)),
 * a mapping file ([iswc-mapping_test.rdf](https://github.com/nkons/r2rml-parser/blob/master/iswc/iswc-mapping_test.rdf)), and
