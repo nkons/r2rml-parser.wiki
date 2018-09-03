@@ -6,6 +6,7 @@ The software is effectively used by scholars and companies worldwide, including:
 * [Forest Management Institute, Czech Republic](http://www.uhul.cz/)
 * [Kuehne + Nagel](http://www.kuehne-nagel.com/)
 * [Ontotext](http://www.ontotext.com/)
+* [PwC Belgium](https://www.pwc.be/)
 * [Universidade Federal do Ceará, Brazil](http://www.ufc.br/)
 * [Université libre de Bruxelles, Belgium](http://www.ulb.ac.be/)
 * [Wells Fargo](http://www.wellsfargo.com/)
