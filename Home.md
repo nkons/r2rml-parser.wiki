@@ -12,7 +12,7 @@ The implementation in its current form:
 
 [**Get started!**](wiki/Getting-started)
 
-Please send any feedback or questions to [nkons@live.com](mailto:nkons@live.com). Happy to discuss how to get value from your data.
+Please send any feedback or questions by [opening a new issue](https://github.com/nkons/r2rml-parser/issues), or get in touch via [nkons.github.io](https://nkons.github.io). Happy to discuss how to get value from your data.
 
 See Also:
 
